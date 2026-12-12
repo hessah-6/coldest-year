@@ -6,20 +6,20 @@
 <title>أبرد سنة في عمرك</title>
 <meta name="claude:search" content="قصة صحفية تفاعلية عن برودة الشتاء في السعودية. يكتب القارئ سنة ميلاده فيرى أبرد سنة عاشها منذ 1990، ثم يرى أبرد شهر في السنة، وخريطة المدن التي يختلف فيها ليل الشتاء عن ليل الصيف أكثر. صفحة بأشرطة زرقاء وحمراء وخريطة نقاط وأعمدة.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;600;700&display=swap">
 <style>
 /* VOICE everyday news feature, calm winter tone, data first
    IDEA a frosty winter supplement page: cold blue leads, warm red only for heat
    PICTURE the birth-year strip: one bar per year since 1990, your years lit, your coldest year marked
    COLOUR ice white ground, deep winter blue ink, frost blue #1f6fd1 lead, heat red #d4442e accent
-   TYPE Cairo titles + IBM Plex Sans Arabic text
+   TYPE Readex Pro for titles and text
    LAYOUT title and input across the top, strip full width beneath; stacks on phones */
 :root{color-scheme:light dark;--bg:light-dark(#f6fafd,#0b1622);--card:light-dark(#ffffff,#122233);--ink:light-dark(#0f2236,#e6eef6);--soft:light-dark(#53667a,#9db0c3);--line:light-dark(#d6e2ec,#24384c);--cold:light-dark(#1f6fd1,#5aa2f2);--ice:light-dark(#dcebf8,#14304b);--heat:light-dark(#d4442e,#f06a52);--dim:light-dark(#c9d6e2,#2a3d50)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
-body{background:var(--bg);color:var(--ink);font:17px/1.75 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
-h1,h2{font-family:"Cairo","IBM Plex Sans Arabic",sans-serif;line-height:1.3;letter-spacing:0;text-wrap:balance;margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.75 "Readex Pro",Tahoma,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Readex Pro",sans-serif;line-height:1.3;letter-spacing:0;text-wrap:balance;margin:0}
 .band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .wrap{max-width:1180px;margin:0 auto}
 .prose{max-width:68ch}
@@ -41,11 +41,11 @@ svg .ar{direction:rtl;unicode-bidi:plaintext}
 .tool{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:14px}
 .ask label{display:block;font-weight:700;margin-bottom:6px}
 .stepper{display:flex;gap:8px;align-items:center}
-.stepper input{font:700 28px "IBM Plex Sans Arabic",sans-serif;width:6.2em;height:56px;text-align:center;border:2px solid var(--cold);border-radius:10px;background:var(--card);color:var(--ink)}
+.stepper input{font:700 28px "Readex Pro",sans-serif;width:6.2em;height:56px;text-align:center;border:2px solid var(--cold);border-radius:10px;background:var(--card);color:var(--ink)}
 .stepper button{width:48px;height:56px;border-radius:10px;border:2px solid var(--line);background:var(--card);color:var(--ink);font-size:24px;cursor:pointer}
 .stepper button:focus-visible,.stepper input:focus-visible,.city:focus-visible{outline:3px solid var(--cold);outline-offset:2px}
 .answer{font-size:clamp(18px,2.2vw,22px)}
-.answer b.big{display:block;font-family:"Cairo",sans-serif;font-size:clamp(40px,7vw,68px);line-height:1;color:var(--cold)}
+.answer b.big{display:block;font-family:"Readex Pro",sans-serif;font-size:clamp(40px,7vw,68px);line-height:1;color:var(--cold)}
 .answer .note{color:var(--soft);font-size:16px}
 #strip{height:300px}
 .legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--soft)}
@@ -82,7 +82,7 @@ svg .ar{direction:rtl;unicode-bidi:plaintext}
 <style>
 .story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:40px;align-items:start}
 .fact{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
-.fact b{display:block;font-family:"Cairo",sans-serif;font-size:44px;line-height:1.1;color:var(--cold)}
+.fact b{display:block;font-family:"Readex Pro",sans-serif;font-size:44px;line-height:1.1;color:var(--cold)}
 .fact span{color:var(--soft);font-size:15px}
 @media(max-width:800px){.story{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -90,12 +90,12 @@ svg .ar{direction:rtl;unicode-bidi:plaintext}
  <div class="wrap story">
   <div class="prose">
    <h2 style="font-size:clamp(26px,3.4vw,36px);margin-bottom:14px">1992 أبرد سنة منذ أكثر من ثلاثين عامًا</h2>
-   <p>يقول كبار السن كل شتاء إن البرد في الماضي كان أشد، ولنتحقق من ذلك رجعنا إلى حرارة المملكة سنة بسنة من 1990 إلى 2025، وقارنّا كل سنة بمتوسط 1991 إلى 2020.</p>
-   <p>كانت 1992 أبرد سنة في هذه الفترة، بلغ متوسط حرارتها 23.98 درجة مئوية، أي أقل من المتوسط (25.99 درجة) بـ 2.01 درجة، والفرق كبير لأنه متوسط أيام السنة كلها، ليلها ونهارها، ولم تقترب منه أي سنة أخرى: ثاني أبرد سنة هي 1993، وكانت أقل من المتوسط بـ 0.98 درجة فقط.</p>
+   <p>يحتفي السعوديون بمقدم فصل الشتاء ببهجة ظاهرة، ويتتبعون أحوال الطقس خلاله كممارسة مجتمعية شائعة، وتدور خلال مجالسه عبارة يرددها كبار السن كل شتاء "أن البرد في الماضي كان أشد"، وانطلاقاً من ذلك تم تحليل البيانات الصادرة عن خدمة كوبرنيكوس لتغير المناخ (C3S) التي يديرها المركز الأوروبي للتنبؤات الجوية، والتي ترصد درجات الحرارة على الكرة الأرضية عموماً بما فيها درجات الحرارة في السعودية.</p>
+   <p>التحليل تناول درجات الحرارة للثلاثين سنة الماضية من 1990 إلى 2025، وبمقارنة المتوسطات للأعوام 1991 إلى 2020، ليتبين أن 1992 كانت هي الأبرد، حيث بلغ متوسط حرارتها 23.98 درجة مئوية، أي أقل من المتوسط (25.99 درجة) بـ 2.01 درجة، والفرق كبير لأنه متوسط أيام السنة كلها، ليلها ونهارها، ولم تقترب منه أي سنة أخرى: وتلتها سنة هي 1993، وكانت أقل من المتوسط بـ 0.98 درجة فقط.</p>
    <p>وفي يناير 1992 شهدت المملكة أقوى موجة برد في تاريخها بحسب المركز الوطني للأرصاد، استمرت سبعة أيام، وسجّلت فيها محطة حائل 9.3 درجات تحت الصفر في الخامس من يناير، وهي أدنى درجة في تلك الموجة، لكن أبرد مدينة في متوسط ليالي يناير هي طريف، كما تُظهر خريطة المدن أدناه.</p>
-   <p>وقلّت السنوات الباردة بعد ذلك، فمن أصل 15 سنة كانت أبرد من المتوسط، جاءت ثماني سنوات بين 1990 و1997، وآخرها 2013، ولم تمرّ على المملكة منذ 2014 سنة أبرد من المتوسط.</p>
-   <p>من وُلد بعد 1992 لم تمرّ عليه سنة بذلك البرد، اكتب سنة ميلادك في الأعلى لترى أبرد سنة في عمرك.</p>
-   <p class="src">مصدر موجة البرد: المتحدث باسم المركز الوطني للأرصاد حسين القحطاني، في تصريح نشرته صحيفة عكاظ.</p>
+   <p>وتضاءلت السنوات الباردة بعد ذلك، فمن أصل 15 سنة كانت أبرد من المتوسط، جاءت ثماني سنوات بين 1990 و1997، وآخرها 2013، ولم تمرّ على المملكة منذ 2014 سنة أبرد من المتوسط.</p>
+   <p>من وُلد بعد 1992، يمكن معرفة أبرد سنة من خلال إدراج سنة ميلادك في المؤشر.</p>
+   <p class="src">المصدر: المركز الأوروبي للتنبؤات الجوية عبر Our World in Data، المركز الوطني للأرصاد</p>
   </div>
   <div class="fact" id="fact92"></div>
  </div>
@@ -151,7 +151,7 @@ svg .ar{direction:rtl;unicode-bidi:plaintext}
 .bars .h{background:var(--heat)}
 .gap{text-align:end;white-space:nowrap;font-weight:700}
 .pick{border-top:1px solid var(--line);margin-top:10px;padding-top:10px}
-.pick h3{margin:0 0 4px;font-family:"Cairo",sans-serif;font-size:22px}
+.pick h3{margin:0 0 4px;font-family:"Readex Pro",sans-serif;font-size:22px}
 .pick .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;border-top:1px solid var(--line);padding-top:6px;margin-top:6px}
 .pick .row b{white-space:nowrap}
 @media(max-width:820px){.mapgrid{grid-template-columns:minmax(0,1fr)}.rows{max-height:none}}
